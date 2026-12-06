@@ -1,0 +1,38 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue100": -8
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "artyle:font/stations/category_selection.png",
+      "ascent": 13,
+      "height": 256,
+      "chars": ["\ue101"]
+    },
+    {
+      "type": "bitmap",
+      "file": "artyle:font/stations/crafts_list.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": ["\ue102"]
+    },
+    {
+      "type": "bitmap",
+      "file": "artyle:font/stations/saw.png",
+      "ascent": 13,
+      "height": 133,
+      "chars": ["\ue103"]
+    },
+    {
+      "type": "bitmap",
+      "file": "artyle:font/stations/furnace.png",
+      "ascent": 13,
+      "height": 222,
+      "chars": ["\ue104"]
+    }
+  ]
+}

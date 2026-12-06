@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "attached=false,disarmed=false,east=false,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_e"
+    },
+    "attached=true,disarmed=false,east=false,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_se"
+    },
+    "attached=false,disarmed=true,east=false,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_s"
+    },
+    "attached=true,disarmed=true,east=false,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_sw"
+    },
+    "attached=false,disarmed=false,east=true,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_w"
+    },
+    "attached=true,disarmed=false,east=true,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_nw"
+    },
+    "attached=false,disarmed=true,east=true,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_n"
+    },
+    "attached=true,disarmed=true,east=true,north=false,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_main_ne"
+    },
+    "attached=false,disarmed=false,east=false,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_e"
+    },
+    "attached=true,disarmed=false,east=false,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_se"
+    },
+    "attached=false,disarmed=true,east=false,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_s"
+    },
+    "attached=true,disarmed=true,east=false,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_sw"
+    },
+    "attached=false,disarmed=false,east=true,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_w"
+    },
+    "attached=true,disarmed=false,east=true,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_nw"
+    },
+    "attached=false,disarmed=true,east=true,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_n"
+    },
+    "attached=true,disarmed=true,east=true,north=true,south=false,west=false": {
+      "model": "minecraft:block/trees/branches/oak_fork_ne"
+    },
+    "attached=false,disarmed=false,east=false,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/oak_twig_e"
+    },
+    "attached=true,disarmed=false,east=false,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/oak_twig_s"
+    },
+    "attached=false,disarmed=true,east=false,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/oak_twig_w"
+    },
+    "attached=true,disarmed=true,east=false,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/oak_twig_n"
+    },
+    "attached=false,disarmed=false,east=true,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_e"
+    },
+    "attached=true,disarmed=false,east=true,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_se"
+    },
+    "attached=false,disarmed=true,east=true,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_s"
+    },
+    "attached=true,disarmed=true,east=true,north=false,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_sw"
+    },
+    "attached=false,disarmed=false,east=false,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_w"
+    },
+    "attached=true,disarmed=false,east=false,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_nw"
+    },
+    "attached=false,disarmed=true,east=false,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_n"
+    },
+    "attached=true,disarmed=true,east=false,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_main_ne"
+    },
+    "attached=false,disarmed=false,east=true,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_fork_e"
+    },
+    "attached=true,disarmed=false,east=true,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_fork_se"
+    },
+    "attached=false,disarmed=true,east=true,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_fork_s"
+    },
+    "attached=true,disarmed=true,east=true,north=true,south=true,west=false": {
+      "model": "minecraft:block/trees/branches/birch_fork_sw"
+    },
+    "attached=false,disarmed=false,east=false,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_fork_w"
+    },
+    "attached=true,disarmed=false,east=false,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_fork_nw"
+    },
+    "attached=false,disarmed=true,east=false,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_fork_n"
+    },
+    "attached=true,disarmed=true,east=false,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_fork_ne"
+    },
+    "attached=false,disarmed=false,east=true,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_twig_e"
+    },
+    "attached=true,disarmed=false,east=true,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_twig_s"
+    },
+    "attached=false,disarmed=true,east=true,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_twig_w"
+    },
+    "attached=true,disarmed=true,east=true,north=false,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/birch_twig_n"
+    },
+    "attached=false,disarmed=false,east=false,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_e"
+    },
+    "attached=true,disarmed=false,east=false,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_se"
+    },
+    "attached=false,disarmed=true,east=false,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_s"
+    },
+    "attached=true,disarmed=true,east=false,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_sw"
+    },
+    "attached=false,disarmed=false,east=true,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_w"
+    },
+    "attached=true,disarmed=false,east=true,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_nw"
+    },
+    "attached=false,disarmed=true,east=true,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_n"
+    },
+    "attached=true,disarmed=true,east=true,north=true,south=false,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_main_ne"
+    },
+    "attached=false,disarmed=false,east=false,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_e"
+    },
+    "attached=true,disarmed=false,east=false,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_se"
+    },
+    "attached=false,disarmed=true,east=false,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_s"
+    },
+    "attached=true,disarmed=true,east=false,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_sw"
+    },
+    "attached=false,disarmed=false,east=true,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_w"
+    },
+    "attached=true,disarmed=false,east=true,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_nw"
+    },
+    "attached=false,disarmed=true,east=true,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_n"
+    },
+    "attached=true,disarmed=true,east=true,north=false,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_fork_ne"
+    },
+    "attached=false,disarmed=false,east=false,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_twig_e"
+    },
+    "attached=true,disarmed=false,east=false,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_twig_s"
+    },
+    "attached=false,disarmed=true,east=false,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_twig_w"
+    },
+    "attached=true,disarmed=true,east=false,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/spruce_twig_n"
+    },
+    "attached=false,disarmed=false,east=true,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/unused"
+    },
+    "attached=true,disarmed=false,east=true,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/unused"
+    },
+    "attached=false,disarmed=true,east=true,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/unused"
+    },
+    "attached=true,disarmed=true,east=true,north=true,south=true,west=true": {
+      "model": "minecraft:block/trees/branches/unused"
+    }
+  }
+}

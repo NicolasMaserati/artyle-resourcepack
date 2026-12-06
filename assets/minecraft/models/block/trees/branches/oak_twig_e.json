@@ -1,0 +1,213 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "bark": "minecraft:block/trees/branches/oak_bark",
+    "particle": "#bark"
+  },
+  "elements": [
+    {
+      "from": [
+        -4.45,
+        6.555,
+        6.18
+      ],
+      "to": [
+        6.45,
+        10.195,
+        9.82
+      ],
+      "faces": {
+        "west": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            3.64,
+            3.64
+          ]
+        },
+        "east": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            3.64,
+            3.64
+          ]
+        },
+        "up": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            10.9,
+            3.64
+          ]
+        },
+        "down": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            10.9,
+            3.64
+          ]
+        },
+        "north": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            10.9,
+            3.64
+          ]
+        },
+        "south": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            10.9,
+            3.64
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.55,
+        8.0175,
+        6.705
+      ],
+      "to": [
+        17.45,
+        10.6075,
+        9.295
+      ],
+      "faces": {
+        "west": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            2.59,
+            2.59
+          ]
+        },
+        "east": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            2.59,
+            2.59
+          ]
+        },
+        "up": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.9,
+            2.59
+          ]
+        },
+        "down": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.9,
+            2.59
+          ]
+        },
+        "north": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.9,
+            2.59
+          ]
+        },
+        "south": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.9,
+            2.59
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        15.4769,
+        9.3375,
+        7.8
+      ],
+      "to": [
+        27.5231,
+        11.5375,
+        10.0
+      ],
+      "faces": {
+        "west": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            2.2,
+            2.2
+          ]
+        },
+        "east": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            2.2,
+            2.2
+          ]
+        },
+        "up": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.046,
+            2.2
+          ]
+        },
+        "down": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.046,
+            2.2
+          ]
+        },
+        "north": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.046,
+            2.2
+          ]
+        },
+        "south": {
+          "texture": "#bark",
+          "uv": [
+            0,
+            0,
+            12.046,
+            2.2
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "variants": {
+    "east=none,north=none,power=0,south=none,west=none": {
+      "model": "minecraft:block/plants/flax_1"
+    },
+    "east=up,north=none,power=0,south=none,west=none": {
+      "model": "minecraft:block/plants/flax_1"
+    },
+    "east=none,north=side,power=0,south=none,west=none": {
+      "model": "minecraft:block/plants/flax_2"
+    },
+    "east=side,north=none,power=0,south=none,west=none": {
+      "model": "minecraft:block/plants/flax_3"
+    },
+    "east=side,north=side,power=0,south=none,west=none": {
+      "model": "minecraft:block/plants/flax_4"
+    },
+    "east=none,north=none,power=0,south=side,west=none": {
+      "model": "minecraft:block/plants/hemp_1"
+    },
+    "east=none,north=side,power=0,south=side,west=none": {
+      "model": "minecraft:block/plants/hemp_2"
+    },
+    "east=side,north=none,power=0,south=side,west=none": {
+      "model": "minecraft:block/plants/hemp_3"
+    },
+    "east=side,north=side,power=0,south=side,west=none": {
+      "model": "minecraft:block/plants/hemp_4"
+    },
+    "east=none,north=none,power=0,south=side,west=side": {
+      "model": "minecraft:block/plants/tomato_1"
+    },
+    "east=none,north=side,power=0,south=side,west=side": {
+      "model": "minecraft:block/plants/tomato_2"
+    },
+    "east=side,north=none,power=0,south=side,west=side": {
+      "model": "minecraft:block/plants/tomato_3"
+    },
+    "east=side,north=side,power=0,south=side,west=side": {
+      "model": "minecraft:block/plants/tomato_4"
+    },
+    "east=none,north=none,power=0,south=up,west=none": {
+      "model": "minecraft:block/plants/cucumber_1"
+    },
+    "east=none,north=side,power=0,south=up,west=none": {
+      "model": "minecraft:block/plants/cucumber_2"
+    },
+    "east=side,north=none,power=0,south=up,west=none": {
+      "model": "minecraft:block/plants/cucumber_3"
+    },
+    "east=side,north=side,power=0,south=up,west=none": {
+      "model": "minecraft:block/plants/cucumber_4"
+    },
+    "east=none,north=none,power=0,south=none,west=up": {
+      "model": "minecraft:block/plants/cabbage_1"
+    },
+    "east=none,north=side,power=0,south=none,west=up": {
+      "model": "minecraft:block/plants/cabbage_2"
+    },
+    "east=side,north=none,power=0,south=none,west=up": {
+      "model": "minecraft:block/plants/cabbage_3"
+    },
+    "east=side,north=side,power=0,south=none,west=up": {
+      "model": "minecraft:block/plants/cabbage_4"
+    },
+    "east=none,north=none,power=0,south=up,west=up": {
+      "model": "minecraft:block/plants/grape_1"
+    },
+    "east=none,north=side,power=0,south=side,west=up": {
+      "model": "minecraft:block/plants/grape_2"
+    },
+    "east=none,north=side,power=0,south=up,west=up": {
+      "model": "minecraft:block/plants/grape_3"
+    },
+    "east=none,north=up,power=0,south=none,west=none": {
+      "model": "minecraft:block/plants/grape_4"
+    },
+    "east=none,north=up,power=0,south=none,west=side": {
+      "model": "minecraft:block/plants/grape_empty"
+    },
+    "east=none,north=none,power=0,south=up,west=side": {
+      "model": "minecraft:block/plants/raspberry_bush"
+    },
+    "east=none,north=up,power=0,south=none,west=up": {
+      "model": "minecraft:block/plants/raspberry_bush_empty"
+    },
+    "east=none,north=side,power=0,south=up,west=side": {
+      "model": "minecraft:block/plants/blackberry_bush"
+    },
+    "east=none,north=up,power=0,south=side,west=none": {
+      "model": "minecraft:block/plants/blackberry_bush_empty"
+    },
+    "east=side,north=side,power=0,south=up,west=side": {
+      "model": "minecraft:block/plants/blueberry_bush"
+    },
+    "east=none,north=up,power=0,south=side,west=side": {
+      "model": "minecraft:block/plants/blueberry_bush_empty"
+    },
+    "east=side,north=none,power=0,south=up,west=side": {
+      "model": "minecraft:block/plants/wild_strawberry_bush"
+    },
+    "east=none,north=up,power=0,south=side,west=up": {
+      "model": "minecraft:block/plants/wild_strawberry_bush_empty"
+    }
+  }
+}

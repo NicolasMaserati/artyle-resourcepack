@@ -1,0 +1,29 @@
+{
+  "parent": "artyle:item/pipe",
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        -31,
+        -21.96,
+        -3.14
+      ],
+      "translation": [
+        0,
+        12,
+        -2
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -31,
+        -21.96,
+        -3.14
+      ],
+      "translation": [
+        0,
+        12,
+        -2
+      ]
+    }
+  }
+}

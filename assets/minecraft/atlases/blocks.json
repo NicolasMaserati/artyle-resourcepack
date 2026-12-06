@@ -1,0 +1,39 @@
+{
+    "sources": [
+        {
+            "type": "directory",
+            "source": "crafting_stations",
+            "prefix": "crafting_stations/"
+        },
+        {
+            "type": "directory",
+            "source": "dead_animals",
+            "prefix": "dead_animals/"
+        },
+        {
+            "type": "directory",
+            "source": "dishes",
+            "prefix": "dishes/"
+        },
+        {
+            "type": "directory",
+            "source": "helmes",
+            "prefix": "helmes/"
+        },
+        {
+            "type": "directory",
+            "source": "weapons",
+            "prefix": "weapons/"
+        },
+        {
+            "type": "directory",
+            "source": "gui_icons",
+            "prefix": "gui_icons/"
+        },
+        {
+            "type": "directory",
+            "source": "plants",
+            "prefix": "plants/"
+        }
+    ]
+}

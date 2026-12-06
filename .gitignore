@@ -1,0 +1,10 @@
+# macOS noise
+.DS_Store
+
+# Local build output and release archives
+dist/
+*.zip
+
+# Scratch directories produced by earlier content-refresh tasks
+.content-refresh-backup/
+.content-refresh-work/

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "thickness=base,vertical_direction=up": {
+      "model": "minecraft:block/trees/spruce_base"
+    },
+    "thickness=middle,vertical_direction=up": {
+      "model": "minecraft:block/trees/spruce_middle"
+    },
+    "thickness=frustum,vertical_direction=up": {
+      "model": "minecraft:block/trees/spruce_frustum"
+    },
+    "thickness=tip,vertical_direction=up": {
+      "model": "minecraft:block/trees/spruce_tip"
+    },
+    "thickness=tip_merge,vertical_direction=up": {
+      "model": "minecraft:block/trees/spruce_tip_merge"
+    },
+    "thickness=base,vertical_direction=down": {
+      "model": "minecraft:block/trees/pine_base"
+    },
+    "thickness=middle,vertical_direction=down": {
+      "model": "minecraft:block/trees/pine_middle"
+    },
+    "thickness=frustum,vertical_direction=down": {
+      "model": "minecraft:block/trees/pine_frustum"
+    },
+    "thickness=tip,vertical_direction=down": {
+      "model": "minecraft:block/trees/pine_tip"
+    },
+    "thickness=tip_merge,vertical_direction=down": {
+      "model": "minecraft:block/trees/pine_tip_merge"
+    }
+  }
+}

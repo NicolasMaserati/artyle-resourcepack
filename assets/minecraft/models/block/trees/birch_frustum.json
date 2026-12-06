@@ -1,0 +1,23 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "block/trees/birch_bark",
+		"bark": "block/trees/birch_bark"
+	},
+	"elements": [
+		{
+			"from": [2, 0, 2],
+			"to": [14, 16, 14],
+			"faces": {
+				"north": {"uv": [2, 0, 14, 16], "texture": "#bark"},
+				"east": {"uv": [2, 0, 14, 16], "texture": "#bark"},
+				"south": {"uv": [2, 0, 14, 16], "texture": "#bark"},
+				"west": {"uv": [2, 0, 14, 16], "texture": "#bark"},
+				"up": {"uv": [2, 2, 14, 14], "texture": "#bark"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#bark"}
+			}
+		}
+	]
+}

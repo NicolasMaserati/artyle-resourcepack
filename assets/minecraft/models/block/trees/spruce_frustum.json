@@ -1,0 +1,23 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "block/trees/spruce_bark",
+		"bark": "block/trees/spruce_bark"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 1],
+			"to": [15, 16, 15],
+			"faces": {
+				"north": {"uv": [1, 0, 15, 16], "texture": "#bark"},
+				"east": {"uv": [1, 0, 15, 16], "texture": "#bark"},
+				"south": {"uv": [1, 0, 15, 16], "texture": "#bark"},
+				"west": {"uv": [1, 0, 15, 16], "texture": "#bark"},
+				"up": {"uv": [0, 0, 14, 14], "texture": "#bark"},
+				"down": {"uv": [0, 0, 14, 14], "texture": "#bark"}
+			}
+		}
+	]
+}

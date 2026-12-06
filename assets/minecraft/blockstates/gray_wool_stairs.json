@@ -1,0 +1,92 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "south",
+        "shape": "straight|inner_left|inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs",
+        "y": 90,
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "shape": "outer_left|outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs_corner",
+        "y": 90,
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "shape": "straight|inner_left|inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs",
+        "y": 180,
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "shape": "outer_left|outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs_corner",
+        "y": 180,
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "shape": "straight|inner_left|inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs",
+        "y": 270,
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "shape": "outer_left|outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs_corner",
+        "y": 270,
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "shape": "straight|inner_left|inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs",
+        "y": 0,
+        "uvlock": false
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "shape": "outer_left|outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/gray_wool_stairs_corner",
+        "y": 0,
+        "uvlock": false
+      }
+    }
+  ]
+}
